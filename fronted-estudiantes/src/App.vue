@@ -111,7 +111,7 @@ onMounted(() => {
 
 <template>
   <div class="contenedor">
-    <h1>Sistema de Paquetería Andina</h1>
+    <h1>Sistema de Administración de Estudiantes</h1>
     
     <div v-if="mensaje" class="alerta">{{ mensaje }}</div>
 
